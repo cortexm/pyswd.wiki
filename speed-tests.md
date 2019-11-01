@@ -1,6 +1,6 @@
 # Testing speed of read_mem32 on STM32H753II @ 400 MHz
 
-## pyswd version (3b698e7 : 2019-10-31)
+## pyswd old version (3b698e7 : 2019-10-31)
 
 ### ST-Link/V2 V2J35S7 @ 4 MHz
 
